@@ -1,5 +1,5 @@
 /* Oriel Hair Studio: sample build. Edit the colors here. */
-:root{--bg:#f7ece4;--blush:#efd9cf;--tint:#e9c4b3;--clay:#9a4f37;--clay-soft:#c98f78;--sage:#4f6247;--leaf:#7d8f74;--ink:#3a2a2a;--soft:#6a5450;--line:#d9bfb2;--on-sage:#e2eadf;--white:#fff;
+:root{--bg:#f7ece4;--blush:#efd9cf;--tint:#e9c4b3;--clay:#8c442d;--clay-soft:#c98f78;--sage:#4f6247;--leaf:#7d8f74;--ink:#3a2a2a;--soft:#6a5450;--line:#d9bfb2;--on-sage:#e2eadf;--white:#fff;
 --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
 --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 *{box-sizing:border-box}

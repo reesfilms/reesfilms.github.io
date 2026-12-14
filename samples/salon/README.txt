@@ -5,7 +5,7 @@ A fictional business. Built by Rees Films as a sample of what an agency receives
 ## What is in this folder
 - `index.html`: the whole page (semantic HTML, landmarks, one h1, skip link).
 - `style.css`: all styling. Every color is a CSS variable in `:root` at the top; nothing else holds a color value.
-- `README.md`: this file.
+- `README.txt`: this file.
 No JavaScript, no frameworks, no external fonts, images or network requests. The hero drawing is inline SVG, colored by the same variables.
 
 ## Edit it
