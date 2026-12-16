@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fictional spreadsheet clean-up sample | Rees Films</title>
+<meta name="description" content="A fictional 40-row customer list before and after clean-up, with the change note and the files to download.">
+<meta name="theme-color" content="#f3ecdf">
+<style>
+body{background:#f3ecdf;color:#28271f;font:18px/1.55 Georgia,serif;margin:0}
+.doc,footer{max-width:58rem;margin:auto;padding:2rem 5%}
+.mark,.upd,footer,table{font:15px/1.5 system-ui,sans-serif}
+.mark{font-weight:bold;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin-bottom:.5rem}
+p{max-width:68ch}a,.upd{color:#36594c}div{overflow-x:auto}
+table{width:100%;border-collapse:collapse;text-align:left}
+th,td{padding:.45rem .6rem;white-space:pre;border-bottom:1px solid #cfc6b7}
+th{background:#36594c;color:white}tbody tr:nth-child(odd){background:#fffaf1}
+footer{border-top:1px solid #cfc6b7}
+a{display:inline-block;padding:12px 0}
+</style>
+</head>
+<body>
+<main class="doc">
+<p class="mark">Rees Films</p>
+<a class="back" href="#note">Skip to the change note</a>
+<h1>Customer list clean-up</h1>
+<p class="upd">Fictional sample by Cooper of Rees Films</p>
+<p>I made up the names, contact details and states in this list. Compare the first 8 rows below. In row 2, for example, I removed the extra spaces in the name and expanded NI to Nimvale.</p>
+<p>I use modern AI tools for the first pass and review everything by hand.</p>
+<h2>Before</h2><div tabindex="0" role="region" aria-label="Before"><table><thead><tr><th scope="col">Row</th><th scope="col">Name</th><th scope="col">Email</th><th scope="col">Phone</th><th scope="col">State</th><th scope="col">Joined</th></tr></thead><tbody>
+<tr><td>1</td><td> MIRA VENN </td><td> mira.venn@example.com </td><td>212.555.0100</td><td>velora</td><td>01/14/2026</td></tr>
+<tr><td>2</td><td>Theo   Pell</td><td>theo.pell@example.com</td><td>(212) 555-0101</td><td>NI</td><td>17 Jan 2026</td></tr>
+<tr><td>3</td><td>nia tovel</td><td>NIA.TOVEL@example.com</td><td>2125550102</td><td> ORLUNE</td><td>2026-01-20</td></tr>
+<tr><td>4</td><td>Arlo Fenner</td><td> arlo.fenner@example.com </td><td>212 555 0103</td><td>Velora</td><td>Jan 23, 2026</td></tr>
+<tr><td>5</td><td> LIV MARN </td><td>liv.marn@example.com</td><td>1-212-555-0104</td><td>nimvale</td><td>02/14/2026</td></tr>
+<tr><td>6</td><td>Ravi   Bellis</td><td>RAVI.BELLIS@example.com</td><td>212.555.0105</td><td>OR</td><td>17 Feb 2026</td></tr>
+<tr><td>7</td><td>iris kelby</td><td> iris.kelby@example.com </td><td>(212) 555-0106</td><td> VELORA</td><td>2026-02-20</td></tr>
+<tr><td>8</td><td>Owen Drell</td><td>owen.drell@example.com</td><td>2125550107</td><td>Nimvale</td><td>Feb 23, 2026</td></tr>
+</tbody></table></div><h2>After</h2><div tabindex="0" role="region" aria-label="After"><table><thead><tr><th scope="col">Row</th><th scope="col">Name</th><th scope="col">Email</th><th scope="col">Phone</th><th scope="col">State</th><th scope="col">Joined</th></tr></thead><tbody>
+<tr><td>1</td><td>Mira Venn</td><td>mira.venn@example.com</td><td>(212) 555-0100</td><td>Velora</td><td>2026-01-14</td></tr>
+<tr><td>2</td><td>Theo Pell</td><td>theo.pell@example.com</td><td>(212) 555-0101</td><td>Nimvale</td><td>2026-01-17</td></tr>
+<tr><td>3</td><td>Nia Tovel</td><td>nia.tovel@example.com</td><td>(212) 555-0102</td><td>Orlune</td><td>2026-01-20</td></tr>
+<tr><td>4</td><td>Arlo Fenner</td><td>arlo.fenner@example.com</td><td>(212) 555-0103</td><td>Velora</td><td>2026-01-23</td></tr>
+<tr><td>5</td><td>Liv Marn</td><td>liv.marn@example.com</td><td>(212) 555-0104</td><td>Nimvale</td><td>2026-02-14</td></tr>
+<tr><td>6</td><td>Ravi Bellis</td><td>ravi.bellis@example.com</td><td>(212) 555-0105</td><td>Orlune</td><td>2026-02-17</td></tr>
+<tr><td>7</td><td>Iris Kelby</td><td>iris.kelby@example.com</td><td>(212) 555-0106</td><td>Velora</td><td>2026-02-20</td></tr>
+<tr><td>8</td><td>Owen Drell</td><td>owen.drell@example.com</td><td>(212) 555-0107</td><td>Nimvale</td><td>2026-02-23</td></tr>
+</tbody></table></div><h2 id="note">Change note</h2>
+<p>I started with 40 fictional rows. I kept 33 in after.csv, removed 4 duplicates and set aside 3 in flagged_rows.csv. Row numbers refer to the original list.</p>
+<p>I kept the first copy when all five fields matched after cleanup. Rows 37, 38, 39 and 40 repeated rows 1, 6, 14 and 25, respectively.</p>
+<p>Across the 33 rows I kept, I changed the spacing or case of 25 names and 22 email addresses. I reformatted 26 phone numbers, wrote out 25 state names in consistent case and put 25 dates in year-month-day order.</p>
+<p>Row 34 could mean March 4 or April 3. Row 35 lists two states. Row 36 gives February 29 in a year with only 28 days that month. I kept the original values and added a question for each row.</p>
+<h2>Sample files</h2>
+<ul>
+<li><a download href="before.csv">Original list (CSV)</a></li>
+<li><a download href="after.csv">Clean list (CSV)</a></li>
+<li><a download href="flagged_rows.csv">Rows with questions (CSV)</a></li>
+<li><a download href="change_note.md">Change note (Markdown)</a></li>
+</ul>
+</main>
+<footer><p>Rees Films LLC</p></footer>
+</body>
+</html>
